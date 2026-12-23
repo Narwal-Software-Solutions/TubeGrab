@@ -9,8 +9,8 @@
 | Platform | Type | Link / Action |
 |---|---|---|
 | 🌐 **Live Web App** | Firebase Hosting | [![Open Web App](https://img.shields.io/badge/Firebase_Web-Launch_TubeGrab-FFA611?style=for-the-badge&logo=firebase&logoColor=black)](https://tubegrab-narwal.web.app) |
-| 📱 **Android App** | Native APK | [![Download APK](https://img.shields.io/badge/Android-Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/narwalindustries/TubeGrab/releases/latest/download/tubegrab.apk) |
-| 💻 **Windows App** | Desktop Bundle | [![Download Windows](https://img.shields.io/badge/Windows-Download_Desktop-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/narwalindustries/TubeGrab/archive/refs/heads/main.zip) |
+| 📱 **Android App** | Native APK | [![Download APK](https://img.shields.io/badge/Android-Download_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Narwal-Software-Solutions/TubeGrab/releases/latest/download/tubegrab.apk) |
+| 💻 **Windows App** | Desktop Bundle | [![Download Windows](https://img.shields.io/badge/Windows-Download_Desktop-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Narwal-Software-Solutions/TubeGrab/archive/refs/heads/main.zip) |
 
 * 🌐 **Firebase Website**: Instant access in any browser. If the backend is on standby, simply tap **"Connect & Initialize Engine"** to activate the cloud engine.
 * 📱 **Android APK**: Native YouTube-style mobile UI with background downloading straight to your phone's `Download/` folder.
@@ -48,7 +48,7 @@ If you are looking for a hassle-free **YouTube downloader**, TubeGrab is the per
 ---
 
 ## 🔗 Repository
-🌐 **[GitHub Repository](https://github.com/narwalindustries/TubeGrab)**
+🌐 **[GitHub Repository](https://github.com/Narwal-Software-Solutions/TubeGrab)**
 
 ---
 
@@ -72,7 +72,7 @@ If you are looking for a hassle-free **YouTube downloader**, TubeGrab is the per
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/narwalindustries/TubeGrab.git
+   git clone https://github.com/Narwal-Software-Solutions/TubeGrab.git
    cd TubeGrab
    ```
 
